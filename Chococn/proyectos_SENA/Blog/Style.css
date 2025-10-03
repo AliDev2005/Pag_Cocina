@@ -1,0 +1,139 @@
+h1 {
+    font-size: 20px;
+    font-family: sans-serif;
+    font-weight: bold;
+    border-style: solid;
+    align-content: center;
+    color: rgb(0, 0, 0);
+    text-align: center;
+}
+.titulo{
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-align: center;
+    letter-spacing: 1.5px;
+    margin: 20px 0;
+    padding: 15px;
+    border: 2px solid transparent;
+    border-radius:10px;
+    color: #000000;
+    background: linear-gradient(135deg,#16815f,#091018);
+    box-shadow: 0 4px 10px rgba(0,0,0, 0.2);
+    transition: transform 0.3s ease;
+}
+.titulo:hover{
+    transform: scale(1.05);
+}
+h2{
+    font-weight: bold;
+    font-size: 14px;
+    font-family: sans-serif;
+}
+.menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;           
+  justify-content: center; 
+  gap: 15px;              
+}
+.menu li {
+  background-color: #000000;   
+  color: rgb(255, 255, 255);
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  border: 2px solid #cc0000;
+  font-weight: bold;
+  transition: all 0.3s ease-in-out;
+}
+
+.menu li:hover {
+  background-color: #048846;  
+  color: yellow;
+  transform: scale(1.1);       
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.4);
+
+
+}
+
+body{
+    text-align: center;
+    background : rgb(28, 125, 72);
+    width: 940px;
+    border: 1px solid black;
+    margin: 15px auto;
+}
+.header{
+        background: rgb(9, 70, 25);
+        border: 1px solid black;
+        padding: 5px;
+        vertical-align: auto;
+}
+
+.header h1{
+    text-align: center;
+}
+.menu{
+    background: rgb(0, 0, 0);
+    padding: 5px 15px;
+    text-align: center;
+}
+.menu li{
+    list-style: none;
+    padding: 5px;
+    font:bold 12px verdana;
+    border: 1px solid black;
+    display: inline-block;
+}
+.seccion{
+    width: 600px;
+    margin: 20px;
+    border: 1px solid black;
+    float: left;
+}
+article{
+    background: transparent rgb(255, 255, 255);
+    border: 1px solid rgb(23, 57, 33);
+    margin-bottom: 15px;
+}
+time{
+    color:rgb(0, 0, 0);
+}
+article footer{
+    text-align: right;
+}
+aside {
+    width: 30%;
+    float:left;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.columna{
+    width: 300px;
+    border: 1px solid black;
+    float:left;
+    margin: 20px 0px;
+}
+.columna blockquote{
+    border: 1px solid black;
+    background:rgb(46, 94, 69);
+    border-left: 0px solid #333;
+    padding: 40px;
+    font-style: normal;
+
+}
+.footer{
+    clear:both;
+    padding:20px;
+    background:rgb(0, 0, 0);
+    color: white;
+
+}
+img{
+    width: 200px;
+    display:block;
+    margin: auto;
+    height: 140px;
+}
